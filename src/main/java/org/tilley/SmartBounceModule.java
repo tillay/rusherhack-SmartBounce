@@ -17,7 +17,8 @@ public class SmartBounceModule extends ToggleableModule {
 
 	private final ToggleableModule rusherElytraFly;
 	private final NumberSetting<Float> rusherElytraFlyPitch;
-
+	
+	@SuppressWarnings("unchecked")
 	public SmartBounceModule() {
 		super("SmartBounce","Fix ebounce getting stuck on one block high obstacles", ModuleCategory.MOVEMENT);
 
