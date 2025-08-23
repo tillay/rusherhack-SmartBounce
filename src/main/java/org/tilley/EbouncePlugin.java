@@ -13,10 +13,6 @@ public class EbouncePlugin extends Plugin {
 		final SmartBounceModule SmartBounceModule = new SmartBounceModule();
 		RusherHackAPI.getModuleManager().registerFeature(SmartBounceModule);
 
-		final SmartBoostModule SmartBoostModule = new SmartBoostModule();
-		RusherHackAPI.getModuleManager().registerFeature(SmartBoostModule);
-
-
 	}
 
 	@Override
